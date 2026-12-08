@@ -82,8 +82,8 @@ a {
   text-align: left;
 }
 
-.header-name,
-a.header {
+.header-name {
+  width: fit-content;
   color: inherit;
   font-family: "Full Frontal", "IBM Plex Mono", monospace;
   font-size: clamp(3.16rem, 4.92vw, 3.37rem);
@@ -308,8 +308,7 @@ a.header {
     font-size: 1.0625rem;
   }
 
-  .header-name,
-  a.header {
+  .header-name {
     font-size: clamp(1.65rem, 9vw, 2.47rem);
   }
 
